@@ -1,0 +1,13 @@
+body {
+    background-color: lightskyblue;
+}
+
+button, img, input {
+    box-shadow: 0 0 15px aqua;
+    transition: 0.2s;
+}
+
+button:hover {
+    box-shadow: 0 0 30px blue;
+    cursor: pointer;
+}
